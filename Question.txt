@@ -1,0 +1,34 @@
+Build a reusable React component called <UserTable /> that fulfills the following requirements:
+
+Functional Requirements:
+
+Fetch user data from the API:
+https://dummyjson.com/users?limit=1000&skip=0
+Use TanStack Query for data fetching and caching.
+
+Table Display:
+Show user data in a table with the following columns:
+Name (combine first + last name)
+Email
+Phone
+
+Search Filter:
+Add a search input field to filter users by name (first + last) on the client side.
+Search should be case-insensitive.
+Reset to page 1 when a new search term is entered.
+
+Pagination:
+Display 10 users per page.
+Add Next and Previous buttons to paginate through filtered results.
+Disable navigation buttons appropriately when on first or last page.
+
+Optimization Requirements:
+Use useMemo to memoize filtered and paginated data to avoid unnecessary recalculations.
+Use React.FC and proper TypeScript typings for the response, user model, and props (if needed).
+Minimize unnecessary re-renders by scoping state properly (search, page).
+
+Handle edge cases:
+Show loading indicator (isLoading)
+Show error state if fetching fails
+Show "No users found" if filter returns no results
+
